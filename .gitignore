@@ -1,0 +1,22 @@
+# Personal data — never commit these to a public repo.
+# Share only the templates (*.example.*). Your own records stay local
+# or in a private repo.
+candidate_profile.yaml
+master_resume_content.md
+job_registry.json
+state.json
+private/
+applications/
+!applications/_example_ExampleCorp_REQ0000/
+job_radar/radar_*.md
+batches/batch_*_results.md
+jobs/
+!jobs/example_job.json
+
+# Build outputs
+resume/build/
+*.aux
+*.log
+*.out
+*.pdf
+__pycache__/
